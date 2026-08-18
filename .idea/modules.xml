@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Kotlin_Onboarding_OOP.iml" filepath="$PROJECT_DIR$/.idea/modules/Kotlin_Onboarding_OOP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/FeedbackSurvey/Survey/Kotlin_Onboarding_OOP.FeedbackSurvey-Survey.iml" filepath="$PROJECT_DIR$/.idea/modules/FeedbackSurvey/Survey/Kotlin_Onboarding_OOP.FeedbackSurvey-Survey.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/FeedbackSurvey/Survey/Kotlin_Onboarding_OOP.FeedbackSurvey-Survey.main.iml" filepath="$PROJECT_DIR$/.idea/modules/FeedbackSurvey/Survey/Kotlin_Onboarding_OOP.FeedbackSurvey-Survey.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/FeedbackSurvey/Survey/Kotlin_Onboarding_OOP.FeedbackSurvey-Survey.test.iml" filepath="$PROJECT_DIR$/.idea/modules/FeedbackSurvey/Survey/Kotlin_Onboarding_OOP.FeedbackSurvey-Survey.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/aliasServer/task/Kotlin_Onboarding_OOP.aliasServer-task.iml" filepath="$PROJECT_DIR$/.idea/modules/aliasServer/task/Kotlin_Onboarding_OOP.aliasServer-task.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/aliasServer/task/Kotlin_Onboarding_OOP.aliasServer-task.main.iml" filepath="$PROJECT_DIR$/.idea/modules/aliasServer/task/Kotlin_Onboarding_OOP.aliasServer-task.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/aliasServer/task/Kotlin_Onboarding_OOP.aliasServer-task.test.iml" filepath="$PROJECT_DIR$/.idea/modules/aliasServer/task/Kotlin_Onboarding_OOP.aliasServer-task.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/codenamesServer/task/Kotlin_Onboarding_OOP.codenamesServer-task.iml" filepath="$PROJECT_DIR$/.idea/modules/codenamesServer/task/Kotlin_Onboarding_OOP.codenamesServer-task.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/codenamesServer/task/Kotlin_Onboarding_OOP.codenamesServer-task.main.iml" filepath="$PROJECT_DIR$/.idea/modules/codenamesServer/task/Kotlin_Onboarding_OOP.codenamesServer-task.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/codenamesServer/task/Kotlin_Onboarding_OOP.codenamesServer-task.test.iml" filepath="$PROJECT_DIR$/.idea/modules/codenamesServer/task/Kotlin_Onboarding_OOP.codenamesServer-task.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/introduction/task/Kotlin_Onboarding_OOP.introduction-task.iml" filepath="$PROJECT_DIR$/.idea/modules/introduction/task/Kotlin_Onboarding_OOP.introduction-task.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/introduction/task/Kotlin_Onboarding_OOP.introduction-task.main.iml" filepath="$PROJECT_DIR$/.idea/modules/introduction/task/Kotlin_Onboarding_OOP.introduction-task.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/introduction/task/Kotlin_Onboarding_OOP.introduction-task.test.iml" filepath="$PROJECT_DIR$/.idea/modules/introduction/task/Kotlin_Onboarding_OOP.introduction-task.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Kotlin_Onboarding_OOP.main.iml" filepath="$PROJECT_DIR$/.idea/modules/Kotlin_Onboarding_OOP.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/memoryTrainerServer/task/Kotlin_Onboarding_OOP.memoryTrainerServer-task.iml" filepath="$PROJECT_DIR$/.idea/modules/memoryTrainerServer/task/Kotlin_Onboarding_OOP.memoryTrainerServer-task.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/memoryTrainerServer/task/Kotlin_Onboarding_OOP.memoryTrainerServer-task.main.iml" filepath="$PROJECT_DIR$/.idea/modules/memoryTrainerServer/task/Kotlin_Onboarding_OOP.memoryTrainerServer-task.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/memoryTrainerServer/task/Kotlin_Onboarding_OOP.memoryTrainerServer-task.test.iml" filepath="$PROJECT_DIR$/.idea/modules/memoryTrainerServer/task/Kotlin_Onboarding_OOP.memoryTrainerServer-task.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Kotlin_Onboarding_OOP.test.iml" filepath="$PROJECT_DIR$/.idea/modules/Kotlin_Onboarding_OOP.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/utils/Kotlin_Onboarding_OOP.utils.iml" filepath="$PROJECT_DIR$/.idea/modules/utils/Kotlin_Onboarding_OOP.utils.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/utils/Kotlin_Onboarding_OOP.utils.main.iml" filepath="$PROJECT_DIR$/.idea/modules/utils/Kotlin_Onboarding_OOP.utils.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/utils/Kotlin_Onboarding_OOP.utils.test.iml" filepath="$PROJECT_DIR$/.idea/modules/utils/Kotlin_Onboarding_OOP.utils.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/wordsGeneratorServer/task/Kotlin_Onboarding_OOP.wordsGeneratorServer-task.iml" filepath="$PROJECT_DIR$/.idea/modules/wordsGeneratorServer/task/Kotlin_Onboarding_OOP.wordsGeneratorServer-task.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/wordsGeneratorServer/task/Kotlin_Onboarding_OOP.wordsGeneratorServer-task.main.iml" filepath="$PROJECT_DIR$/.idea/modules/wordsGeneratorServer/task/Kotlin_Onboarding_OOP.wordsGeneratorServer-task.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/wordsGeneratorServer/task/Kotlin_Onboarding_OOP.wordsGeneratorServer-task.test.iml" filepath="$PROJECT_DIR$/.idea/modules/wordsGeneratorServer/task/Kotlin_Onboarding_OOP.wordsGeneratorServer-task.test.iml" />
+    </modules>
+  </component>
+</project>

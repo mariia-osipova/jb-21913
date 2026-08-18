@@ -1,0 +1,91 @@
+type: marketplace
+title: "Kotlin Onboarding 2: Object-Oriented Programming"
+language: English
+summary: "<p>Build more than just code – build structure. This hands-on Kotlin module\
+  \ introduces object-oriented programming through guided, creative projects like\
+  \ a Memory Trainer. Ideal for learners with basic Kotlin.</p>"
+programming_language: Kotlin
+content:
+  - introduction
+  - aliasServer
+  - wordsGeneratorServer
+  - codenamesServer
+  - memoryTrainerServer
+  - FeedbackSurvey
+additional_files:
+  - name: LICENSE
+  - name: gradle/wrapper/gradle-wrapper.properties
+  - name: codenamesServer/build.gradle.kts
+  - name: contributing.md
+  - name: build.gradle.kts
+  - name: gradle.properties
+  - name: utils/build.gradle.kts
+  - name: utils/src/main/resources/images/run/alias_run.png
+    is_binary: true
+  - name: utils/src/main/resources/images/run/codenames_run.png
+    is_binary: true
+  - name: utils/src/main/resources/images/run/alias_run_dark.png
+    is_binary: true
+  - name: utils/src/main/resources/images/run/codenames_run_dark.png
+    is_binary: true
+  - name: utils/src/main/resources/images/run/memory_trainer_run.png
+    is_binary: true
+  - name: utils/src/main/resources/images/run/words_generator_run.png
+    is_binary: true
+  - name: utils/src/main/resources/images/run/memory_trainer_run_dark.png
+    is_binary: true
+  - name: utils/src/main/resources/images/run/words_generator_run_dark.png
+    is_binary: true
+  - name: utils/src/main/resources/images/main/alias.png
+    is_binary: true
+  - name: utils/src/main/resources/images/main/codenames.png
+    is_binary: true
+  - name: utils/src/main/resources/images/main/memory_trainer.png
+    is_binary: true
+  - name: utils/src/main/resources/images/main/words_generator.png
+    is_binary: true
+  - name: utils/src/main/resources/images/stop/alias_stop.png
+    is_binary: true
+  - name: utils/src/main/resources/images/stop/codenames_stop.png
+    is_binary: true
+  - name: utils/src/main/resources/images/stop/alias_stop_dark.png
+    is_binary: true
+  - name: utils/src/main/resources/images/stop/codenames_stop_dark.png
+    is_binary: true
+  - name: utils/src/main/resources/images/stop/memory_trainer_stop.png
+    is_binary: true
+  - name: utils/src/main/resources/images/stop/words_generator_stop.png
+    is_binary: true
+  - name: utils/src/main/resources/images/stop/memory_trainer_stop_dark.png
+    is_binary: true
+  - name: utils/src/main/resources/images/stop/words_generator_stop_dark.png
+    is_binary: true
+  - name: utils/src/main/resources/images/states/alias/state1.gif
+    is_binary: true
+  - name: utils/src/main/resources/images/states/alias/state2.gif
+    is_binary: true
+  - name: utils/src/main/resources/images/states/codenames/state1.gif
+    is_binary: true
+  - name: utils/src/main/resources/images/states/codenames/state2.gif
+    is_binary: true
+  - name: utils/src/main/resources/images/states/codenames/keycard.png
+    is_binary: true
+  - name: utils/src/main/resources/images/states/codenames/keycardSmall.png
+    is_binary: true
+  - name: utils/src/main/resources/images/states/memoryTrainer/state1.gif
+    is_binary: true
+  - name: utils/src/main/resources/images/states/memoryTrainer/state2.gif
+    is_binary: true
+  - name: utils/src/main/resources/images/states/wordGenerator/state1.gif
+    is_binary: true
+  - name: utils/src/main/resources/images/states/wordGenerator/state2.gif
+    is_binary: true
+  - name: utils/src/main/kotlin/commonTests/team/Util.kt
+  - name: utils/src/main/kotlin/commonTests/results/Util.kt
+  - name: settings.gradle.kts
+  - name: wordsGeneratorServer/build.gradle.kts
+  - name: .idea/inspectionProfiles/Custom_Inspections.xml
+  - name: .idea/inspectionProfiles/profiles_settings.xml
+mode: Study
+feedback_link: https://plugins.jetbrains.com/plugin/21913-kotlin-onboarding-2-object-oriented-programming/reviews
+yaml_version: 6
